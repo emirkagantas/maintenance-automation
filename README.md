@@ -413,12 +413,6 @@ MaintenanceAutomation/
 
 ---
 
-## 📸 Ekran Görüntüleri / Screenshots
-
-> Ekran görüntüleri eklenecektir. / Screenshots will be added.
-
----
-
 ## 🧪 Testleri Çalıştırma / Running Tests
 
 ```bash
